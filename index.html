@@ -39,7 +39,7 @@ nav .links a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius
 nav .links a:hover{background:#ffffff14;color:#fff}
 @media(max-width:640px){nav .links a.opt{display:none}}
 </style>
-<nav><div class="wrap"><b>Elia<i>.</i>dev</b><div class="links"><a href="#projets">Projets</a><a class="opt" href="#parcours">Parcours</a><a class="opt" href="#competences">Compétences</a></div><button id="lang" type="button" aria-label="Switch to English">EN</button></div></nav>
+<nav><div class="wrap"><b>Elia<i>.</i>dev</b><div class="links"><a href="#projets">Projets</a><a class="opt" href="#parcours">Parcours</a><a class="opt" href="#competences">Compétences</a><a href="#contact">Contact</a></div><button id="lang" type="button" aria-label="Switch to English">EN</button></div></nav>
 
 <style>
 .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
@@ -79,6 +79,7 @@ nav .links a:hover{background:#ffffff14;color:#fff}
 <div class="btns">
 <a class="btn p" href="#projets">Voir mes projets</a>
 <a class="btn s" href="https://github.com/eliaTolojanahary"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
+<a class="btn s" href="#contact">Me contacter</a>
 </div>
 </div>
 <div class="stage" aria-hidden="true">
@@ -127,6 +128,10 @@ nav .links a:hover{background:#ffffff14;color:#fff}
 .mini div{background:#1a191d;border:1px solid #33303a;border-radius:12px;padding:14px;font-size:14px;color:#d8d0d4}
 .mini b{display:block;font-family:Outfit;font-size:17px;color:#fff;margin-bottom:2px}
 @media(max-width:480px){.mini{grid-template-columns:minmax(0,1fr)}}
+.shot{width:100%;border-radius:12px;border:1px solid var(--line);display:block;aspect-ratio:983/640;object-fit:cover;object-position:top;margin-bottom:6px}
+.duo{position:relative;padding:0 0 30px}
+.duo .w{width:100%;border-radius:12px;display:block;box-shadow:0 18px 40px #00000080;border:4px solid #2a2730}
+.duo .m{position:absolute;right:-6px;bottom:0;width:24%;border-radius:16px;border:4px solid #2a2730;box-shadow:0 14px 30px #000000a0}
 </style>
 <section class="band" id="projets"><div class="wrap">
 <h2>Projets</h2>
@@ -138,7 +143,7 @@ nav .links a:hover{background:#ffffff14;color:#fff}
 <p>Application web et mobile pour gérer des formations : une interface web pour l'administration et une application mobile pour les utilisateurs, reliées à la même API.</p>
 <div class="stack"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Expo (React Native)</span><span class="chip">MariaDB</span></div>
 </div>
-<div class="mini"><div><b>Web</b>Interface React</div><div><b>Mobile</b>Appli Expo</div><div><b>API</b>Node.js + MariaDB</div></div>
+<div class="duo"><img class="w" src="img/formation-web.jpg" alt="Tableau de bord formateur de l'application web" loading="lazy"><img class="m" src="img/formation-mobile.jpg" alt="Accueil étudiant de l'application mobile" loading="lazy"></div>
 </article>
 </div>
 </div></section>
@@ -205,20 +210,28 @@ nav .links a:hover{background:#ffffff14;color:#fff}
 @media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
 footer{background:var(--navy);color:#b9adb3;font-size:14px;text-align:center;padding:22px 16px}
 </style>
-
+<section class="band contact" id="contact"><div class="wrap">
+<div><h2>Travaillons ensemble</h2><p>Je cherche un poste de développeuse full stack junior, en CDI, en CDD ou en mission freelance. Écrivez-moi pour parler de votre projet.</p></div>
+<div class="cl">
+<a href="mailto:tljelia374@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Email</small><strong>tljelia374@gmail.com</strong></span></a>
+<a href="tel:+261345476317"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><small>Téléphone et WhatsApp</small><strong>+261 34 54 763 17</strong></span></a>
+<a href="https://github.com/eliaTolojanahary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><span><small>GitHub</small><strong>github.com/eliaTolojanahary</strong></span></a>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Ville</small><strong>Antananarivo, Madagascar</strong></span></div>
+</div>
+</div></section>
 <footer>© 2026 Elia Nantenaina Tolojanahary · Développeuse full stack</footer>
 
 <script>
 {
 const projets=[
-{t:"Gestion des salaires",w:"07/2026",c:"Projet universitaire",d:"Application web full stack de gestion des salaires, connectée à l'API REST de l'ERP Dolibarr.",s:["Vue.js","Node.js","SQLite","API REST"]},
-{t:"Gestion de tickets IT",w:"05/2026",c:"Projet individuel",d:"Suivi des tickets et des équipements informatiques, avec intégration de l'API GLPI.",s:["Vue.js","Node.js","SQLite","API GLPI"]},
+{t:"Gestion des salaires",w:"07/2026",c:"Projet universitaire",d:"Application web full stack de gestion des salaires, connectée à l'API REST de l'ERP Dolibarr.",s:["Vue.js","Node.js","SQLite","API REST"],i:"img/salaires.jpg"},
+{t:"Gestion de tickets IT",w:"05/2026",c:"Projet individuel",d:"Suivi des tickets et des équipements informatiques, avec intégration de l'API GLPI.",s:["Vue.js","Node.js","SQLite","API GLPI"],i:"img/tickets.jpg"},
 {t:"Demandes de visa",w:"2026",c:"Projet d'équipe · 4 personnes",d:"Application de gestion des demandes de visa, développée en sprints avec branches Git et pull requests.",l:["Recherche de dossier","Scan des documents, back et front","Photo d'identité par webcam"],s:["Java","PostgreSQL","Git"],g:"https://github.com/eliaTolojanahary/visaFO"},
 {t:"Mobile Money",w:"07/2026",c:"Projet en binôme",d:"Application de transfert d'argent avec deux espaces : un pour l'opérateur et un pour les clients.",s:["PHP","CodeIgniter 4","SQLite"]},
 {t:"Stockage de fichiers distribué",w:"2024",c:"Projet de programmation système",d:"Serveur Java multithread qui découpe chaque fichier en trois parties, les répartit sur trois serveurs esclaves, puis les rassemble au téléchargement.",s:["Java","Sockets","Multithreading"],g:"https://github.com/eliaTolojanahary/ProgSys"}
 ];
 const esc=v=>String(v).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-document.getElementById('grid').insertAdjacentHTML('beforeend',projets.map(p=>`<article class="proj"><div class="top"><h3>${esc(p.t)}</h3><span class="when">${esc(p.w)}</span></div><div class="ctx">${esc(p.c)}</div><p>${esc(p.d)}</p>${p.l?`<ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="stack">${p.s.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>${p.g?`<a class="gh" href="${esc(p.g)}">Voir le code sur GitHub →</a>`:''}</article>`).join(''));
+document.getElementById('grid').insertAdjacentHTML('beforeend',projets.map(p=>`<article class="proj">${p.i?`<img class="shot" src="${esc(p.i)}" alt="Capture : ${esc(p.t)}" loading="lazy">`:''}<div class="top"><h3>${esc(p.t)}</h3><span class="when">${esc(p.w)}</span></div><div class="ctx">${esc(p.c)}</div><p>${esc(p.d)}</p>${p.l?`<ul>${p.l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="stack">${p.s.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>${p.g?`<a class="gh" href="${esc(p.g)}">Voir le code sur GitHub →</a>`:''}</article>`).join(''));
 const sk=[["Front-end",["React","Vue.js","JavaScript","HTML5","CSS3"]],["Back-end",["Node.js","PHP","CodeIgniter 4","FlightPHP","Java"]],["Mobile",["Expo","React Native"]],["Bases de données",["PostgreSQL","MariaDB","SQLite","PL/pgSQL"]],["API",["Conception d'API REST","Intégration Dolibarr","Intégration GLPI"]],["Outils et méthodes",["Git","GitHub","Pull requests","Sprints","Python"]]];
 document.getElementById('sk').innerHTML=sk.map(([h,a])=>`<div><h3>${h}</h3>${a.map(x=>`<span class="chip">${x}</span>`).join('')}</div>`).join('');
 }
