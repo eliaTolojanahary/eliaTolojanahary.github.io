@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Elia Tolojanahary portfolio</title>
-<meta name="claude:search" content="Portfolio personnel d'une développeuse full stack junior : présentation, projets web et mobile, expérience de stage, compétences et contact. Une page d'accueil bleu nuit avec photo et fenêtre de code illustrée, puis des cartes de projets avec leurs technologies. Aussi appelé CV en ligne, site vitrine ou page développeur.">
+<meta name="claude:search" content="Portfolio personnel d'une développeuse full stack junior, en français et en anglais : présentation, projets web et mobile, expérience de stage, compétences et contact. Une page d'accueil bleu nuit avec photo et fenêtre de code illustrée, puis des cartes de projets avec leurs technologies. Aussi appelé CV en ligne, site vitrine ou page développeur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -26,6 +26,10 @@ img{max-width:100%}
 <body>
 
 <style>
+#lang{margin-left:6px;min-height:40px;min-width:52px;padding:0 12px;border-radius:99px;border:1px solid #ff4f9a88;background:transparent;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s}
+#lang:hover{background:#ff4f9a33}#lang:focus-visible{outline:3px solid #fff;outline-offset:2px}
+</style>
+<style>
 nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:0 max(5vw,16px);border-bottom:1px solid #ffffff1a}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:60px}
 nav b{font-family:Outfit;font-size:19px;margin-right:auto;white-space:nowrap}
@@ -35,7 +39,7 @@ nav .links a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius
 nav .links a:hover{background:#ffffff14;color:#fff}
 @media(max-width:640px){nav .links a.opt{display:none}}
 </style>
-<nav><div class="wrap"><b>Elia<i>.</i>dev</b><div class="links"><a href="#projets">Projets</a><a class="opt" href="#parcours">Parcours</a><a class="opt" href="#competences">Compétences</a><a href="#contact">Contact</a></div></div></nav>
+<nav><div class="wrap"><b>Elia<i>.</i>dev</b><div class="links"><a href="#projets">Projets</a><a class="opt" href="#parcours">Parcours</a><a class="opt" href="#competences">Compétences</a><a href="#contact">Contact</a></div><button id="lang" type="button" aria-label="Switch to English">EN</button></div></nav>
 
 <style>
 .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
@@ -253,5 +257,20 @@ document.getElementById('sk').innerHTML=sk.map(([h,a])=>`<div><h3>${h}</h3>${a.m
 .chip{transition:transform .2s}.chip:hover{transform:scale(1.06)}
 nav b i{display:inline-block;animation:blink 1.2s steps(1) infinite}
 </style>
+<script>
+{
+const EN={"Projets": "Projects", "Parcours": "Background", "Compétences": "Skills", "Ouverte aux opportunités : CDI, CDD, freelance": "Open to opportunities: full-time, contract, freelance", "Développeuse full stack · Web et mobile": "Full stack developer · Web and mobile", "Je conçois des applications web et mobiles avec React, Node.js et Vue.js, et je construis les API REST et les bases de données qui vont avec. Titulaire d'une licence en informatique de l'IT University d'Antananarivo, j'ai travaillé en stage sur une application de gestion de formation, web et mobile.": "I design web and mobile applications with React, Node.js and Vue.js, and I build the REST APIs and databases behind them. I hold a Bachelor's degree in Computer Science from IT University, Antananarivo, and I worked as an intern on a web and mobile training management application.", "Voir mes projets": "See my projects", "Me contacter": "Contact me", "// API de l'appli de formation": "// Training app API", "projets réalisés": "projects completed", "3 mois": "3 months", "de stage en entreprise": "company internship", "Bac+3": "Bachelor's", "Licence informatique": "Computer Science", "Application de gestion de formation": "Training management application", "Stage chez Imtech Info": "Internship at Imtech Info", "Application web et mobile pour gérer des formations : une interface web pour l'administration et une application mobile pour les utilisateurs, reliées à la même API.": "A web and mobile application to manage training programs: a web interface for administrators and a mobile app for users, connected to the same API.", "Interface React": "React interface", "Appli Expo": "Expo app", "Gestion des salaires": "Payroll management", "Projet universitaire": "University project", "Application web full stack de gestion des salaires, connectée à l'API REST de l'ERP Dolibarr.": "Full stack payroll web application connected to the Dolibarr ERP REST API.", "API REST": "REST API", "Gestion de tickets IT": "IT ticket management", "Projet individuel": "Individual project", "Suivi des tickets et des équipements informatiques, avec intégration de l'API GLPI.": "Tracking of IT tickets and equipment, integrated with the GLPI API.", "API GLPI": "GLPI API", "Demandes de visa": "Visa applications", "Projet d'équipe · 4 personnes": "Team project · 4 people", "Application de gestion des demandes de visa, développée en sprints avec branches Git et pull requests.": "Visa application management system, built in sprints with Git branches and pull requests.", "Recherche de dossier": "Application search", "Scan des documents, back et front": "Document scanning, back end and front end", "Photo d'identité par webcam": "ID photo capture by webcam", "Voir le code sur GitHub →": "View the code on GitHub →", "Projet en binôme": "Pair project", "Application de transfert d'argent avec deux espaces : un pour l'opérateur et un pour les clients.": "Money transfer application with two areas: one for the operator and one for customers.", "Stockage de fichiers distribué": "Distributed file storage", "Projet de programmation système": "Systems programming project", "Serveur Java multithread qui découpe chaque fichier en trois parties, les répartit sur trois serveurs esclaves, puis les rassemble au téléchargement.": "Multithreaded Java server that splits each file into three parts, spreads them across three worker servers, then reassembles them on download.", "Expérience": "Experience", "Stagiaire en développement web et mobile": "Web and mobile development intern", "Imtech Info · août – novembre 2026": "Imtech Info · August – November 2026", "Développement d'une application de gestion de formation avec React, Node.js, Expo et MariaDB.": "Built a training management application with React, Node.js, Expo and MariaDB.", "Projets d'équipe à l'université": "University team projects", "Travail en sprints, branches Git et pull requests, en binôme et en équipe de quatre.": "Worked in sprints with Git branches and pull requests, in pairs and in a team of four.", "Formation": "Education", "Titulaire de la licence.": "Bachelor's degree obtained.", "Baccalauréat": "High school diploma", "Bases de données": "Databases", "Conception d'API REST": "REST API design", "Intégration Dolibarr": "Dolibarr integration", "Intégration GLPI": "GLPI integration", "Outils et méthodes": "Tools and methods", "Centres d'intérêt": "Interests", "Arts créatifs, dessin, musique et documentaires scientifiques.": "Creative arts, drawing, music and science documentaries.", "Travaillons ensemble": "Let's work together", "Je cherche un poste de développeuse full stack junior, en CDI, en CDD ou en mission freelance. Écrivez-moi pour parler de votre projet.": "I am looking for a junior full stack developer role: full-time, contract or freelance. Write to me to talk about your project.", "Téléphone et WhatsApp": "Phone and WhatsApp", "Ville": "City", "© 2026 Elia Nantenaina Tolojanahary · Développeuse full stack": "© 2026 Elia Nantenaina Tolojanahary · Full stack developer"};
+const nodes=[];
+const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&/^(SCRIPT|STYLE)$/.test(n.parentElement.tagName)?2:1});
+while(w.nextNode()){const n=w.currentNode,k=n.nodeValue.trim();if(EN[k])nodes.push([n,n.nodeValue,n.nodeValue.replace(k,EN[k])])}
+const b=document.getElementById('lang');
+const set=l=>{for(const[n,fr,en]of nodes)n.nodeValue=l==='en'?en:fr;document.documentElement.lang=l;b.textContent=l==='en'?'FR':'EN';b.setAttribute('aria-label',l==='en'?'Passer en français':'Switch to English');try{localStorage.setItem('lang',l)}catch(e){}};
+let cur=null;try{cur=localStorage.getItem('lang')}catch(e){}
+if(!cur)cur=(navigator.language||'fr').toLowerCase().startsWith('fr')?'fr':'en';
+if(location.hash==='#en')cur='en';if(location.hash==='#fr')cur='fr';
+set(cur);
+b.addEventListener('click',()=>{cur=cur==='en'?'fr':'en';set(cur)});
+}
+</script>
 </body>
 </html>
